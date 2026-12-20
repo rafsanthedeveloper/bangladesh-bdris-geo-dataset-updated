@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the repository maintainer and original government source separately."
+title: "Bangladesh BDRIS Geo Dataset"
+type: dataset
+authors:
+  - name: "Rafsan the developer"
+    website: "https://github.com/rafsanthedeveloper"
+version: "1.0.0"
+repository-code: "https://github.com/rafsanthedeveloper/bangladesh-bdris-geo-dataset"
+keywords: [Bangladesh, BDRIS, geolocation, JSON, Bangla, administrative divisions]
